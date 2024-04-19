@@ -5,7 +5,7 @@ Each of the two states has a configurable packet loss rate.
 The sojourn times in the states are negative exponentially distributed with configurable means.
 
 <div align="center">
-	<img src="gilbert-elliot_loss_model.svg" alt="Illustration of the Gilbert-Elliot model">
+	<img src="imgs/modules/loss/gilbert-elliot_loss_model.svg" alt="Illustration of the Gilbert-Elliot model">
 </div>
 
 In FlowEmu, the model is parametrized using the four parameters e_0, e_1, p_01 and p_10.
@@ -15,7 +15,7 @@ Therefore, a value of p_01 = 0.001 1/ms results in a mean sojourn time of 1 seco
 Accordingly, p_10 is the rate for switching from state 1 to state 0.
 
 <div align="center">
-	<img src="gilbert-elliot_loss_module.png" alt="Screenshot of the Gilbert-Elliot loss module">
+	<img src="imgs/modules/loss/gilbert-elliot_loss_module.png" alt="Screenshot of the Gilbert-Elliot loss module">
 </div>
 
 The module has inputs and outputs in both directions to apply the same loss probability to both directions of bidirectional traffic.

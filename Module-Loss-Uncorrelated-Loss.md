@@ -4,5 +4,5 @@ A single pseudo random number generator is shared between both directions to mak
 The seed of it is configurable in order to change to packet loss sequence.
 
 <div align="center">
-	<img src="uncorrelated_loss_module.png" alt="Screenshot of the uncorrelated loss module">
+	<img src="imgs/modules/loss/uncorrelated_loss_module.png" alt="Screenshot of the uncorrelated loss module">
 </div>

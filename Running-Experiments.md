@@ -36,7 +36,7 @@ source-command = "iperf -c 10.0.2.1 -t 120 -Z cubic"
 control-command = "python -u config/scripts/buffer_size.py"
 ```
 
-The given example specifies five testcases that use a [FIFO Queue](modules/queue/FIFO-Queue) and iPerf.
+The given example specifies five testcases that use a [FIFO Queue](Module-Queue-FIFO-Queue) and iPerf.
 Every testcases file needs to have at least the sections `[metadata]` and `[general]`.
 
 #### Setting Metadata
@@ -54,7 +54,7 @@ In the given example, the *general* testcase is disabled, but defines the `graph
 
 #### Setting Module Parameters
 The *general* testcase is followed by the two simple testcases *shallow-buffer* and *deep-buffer*.
-These testcases set the buffer size of the [FIFO Queue](modules/queue/FIFO-Queue) module to a low or a high value, respectively.
+These testcases set the buffer size of the [FIFO Queue](Module-Queue-FIFO-Queue) module to a low or a high value, respectively.
 This is done by using the module ID followed by the parameter ID separated by a full stop as the key.
 To obtain the module ID and parameter ID of a specific parameter, you can hover over the label on the left-hand side of the parameter in the GUI, as shown in the figure below.
 
@@ -163,6 +163,6 @@ Here, every line is also timestamped.
 ## Result Processing
 Based on the outputted results, figures can be created.
 An example for this can be found in the `tools/plot.py` script.
-The script accepts a `.log` file from an experiment as a command-line argument and plots the queue length of the first [FIFO Queue](modules/queue/FIFO-Queue).
+The script accepts a `.log` file from an experiment as a command-line argument and plots the queue length of the first [FIFO Queue](Module-Queue-FIFO-Queue).
 The figure is shown interactively in a window.
 This script can be used as a basis for writing your own result processing scripts.

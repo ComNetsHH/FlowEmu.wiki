@@ -9,5 +9,5 @@ The interval can be configured directly or is derived from a packet rate.
 Both parameters are linked, so changing one of them updates the other.
 
 <div align="center">
-	<img src="fixed_interval_rate_module.png" alt="Screenshot of the fixed interval rate module">
+	<img src="imgs/modules/rate/fixed_interval_rate_module.png" alt="Screenshot of the fixed interval rate module">
 </div>

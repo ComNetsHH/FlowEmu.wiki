@@ -4,7 +4,7 @@ The mean, minimum and maximum delay of all packets in a sliding window of a conf
 Measurements are taken at a configurable interval.
 
 <div align="center">
-	<img src="delay_meter_module.png" alt="Screenshot of the delay meter module">
+	<img src="imgs/modules/meter/delay_meter_module.png" alt="Screenshot of the delay meter module">
 </div>
 
 By changing the window size, the degree of filtering of the values can be controlled.

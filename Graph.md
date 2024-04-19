@@ -17,7 +17,7 @@ The raw socket module is a special module that is instantiated by FlowEmu itself
 These modules cannot be removed by the user and no further modules of this type can be added.
 
 <div align="center">
-    <img src="modules/socket/raw_socket_module.png" alt="Screenshot of a raw socket module">
+    <img src="imgs/modules/socket/raw_socket_module.png" alt="Screenshot of a raw socket module">
 </div>
 
 The source socket has its port on the right-hand side, while the sink socket has its port on the left-hand side.
@@ -25,25 +25,25 @@ The source socket has its port on the right-hand side, while the sink socket has
 #### Included Modules
 FlowEmu come with the following modules included:
   * Loss
-    * [Uncorrelated Loss](modules/loss/Uncorrelated-Loss)
-    * [Gilbert-Elliot Model](modules/loss/Gilbert-Elliot-Loss)
-    * [Trace](modules/loss/Trace-Loss)
+    * [Uncorrelated Loss](Module-Loss-Uncorrelated-Loss)
+    * [Gilbert-Elliot Model](Module-Loss-Gilbert-Elliot-Loss)
+    * [Trace](Module-Loss-Trace-Loss)
   * Delay
-    * [Fixed Delay](modules/delay/Fixed-Delay)
-    * [Trace](modules/delay/Trace-Delay)
+    * [Fixed Delay](Module-Delay-Fixed-Delay)
+    * [Trace](Module-Delay-Trace-Delay)
   * Queues and AQMs
-    * [FIFO](modules/queue/FIFO-Queue)
-    * [RED](modules/queue/Red-Queue)
-    * [CoDel](modules/queue/CoDel-Queue)
-    * [PIE](modules/queue/PIE-Queue)
-    * [PI2](modules/queue/PI2-Queue)
+    * [FIFO](Module-Queue-FIFO-Queue)
+    * [RED](Module-Queue-Red-Queue)
+    * [CoDel](Module-Queue-CoDel-Queue)
+    * [PIE](Module-Queue-PIE-Queue)
+    * [PI2](Module-Queue-PI2-Queue)
   * Rate Limiters
-    * [Bitrate](modules/rate/Bitrate-Rate)
-    * [Fixed Interval](modules/rate/Fixed-Interval-Rate)
-    * [Trace](modules/rate/Trace-Rate)
+    * [Bitrate](Module-Rate-Bitrate-Rate)
+    * [Fixed Interval](Module-Rate-Fixed-Interval-Rate)
+    * [Trace](Module-Rate-Trace-Rate)
   * Meters
-    * [Delay](modules/meter/Delay-Meter)
-    * [Throughput](modules/meter/Throughput-Meter)
+    * [Delay](Module-Meter-Delay-Meter)
+    * [Throughput](Module-Meter-Throughput-Meter)
 
 ### Components
 A module can define different components that are used to interact with it and to connect the modules to each other.

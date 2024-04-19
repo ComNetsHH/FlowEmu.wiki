@@ -5,7 +5,7 @@ The module has inputs and outputs in both directions.
 The trace file can be set independently for each direction.
 
 <div align="center">
-	<img src="trace_rate_module.png" alt="Screenshot of the trace rate module">
+	<img src="imgs/modules/rate/trace_rate_module.png" alt="Screenshot of the trace rate module">
 </div>
 
 The trace format is compatible with the traces for [Mahimahi](https://github.com/ravinet/mahimahi/tree/master/traces).

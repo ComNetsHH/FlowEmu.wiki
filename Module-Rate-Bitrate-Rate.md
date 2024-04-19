@@ -5,5 +5,5 @@ The packet is buffered inside the module for the transmission delay.
 Afterwards, the packet is sent out and a new packet is dequeued from the connected queue module.
 
 <div align="center">
-	<img src="bitrate_rate_module.png" alt="Screenshot of the bitrate rate module">
+	<img src="imgs/modules/rate/bitrate_rate_module.png" alt="Screenshot of the bitrate rate module">
 </div>

@@ -3,7 +3,7 @@ The throughput in bit/s and byte/s as well as packets/s is computed over a slidi
 Measurements are taken at a configurable interval.
 
 <div align="center">
-	<img src="throughput_meter_module.png" alt="Screenshot of the throughput meter module">
+	<img src="imgs/modules/meter/throughput_meter_module.png" alt="Screenshot of the throughput meter module">
 </div>
 
 By changing the window size, the degree of filtering of the values can be controlled.
